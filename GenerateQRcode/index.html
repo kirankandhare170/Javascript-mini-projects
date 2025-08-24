@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QrGenerate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <p>Enter your wesite Url</p>
+        <input type="text" placeholder="wesite Url" id="qrtext">
+    </div>
+    <div class="imgbox">
+        <img src="" class="qrimage">
+    </div>
+    <button class="q">Generate QR</button>
+    <script>
+        let image =document.querySelector(".imgbox")
+        let qr = document.querySelector(".qrimage")
+        let qrtext = document.querySelector("#qrtext")
+        
+        let btn = document.querySelector(".q")
+        btn.addEventListener("click", () => {
+            console.log("what")
+            qr.src = "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=" + qrtext.value
+        })
+    </script>
+</body>
+
+</html>

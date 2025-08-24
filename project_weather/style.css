@@ -1,0 +1,128 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body Styling */
+body {
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Container */
+.container {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    padding: 30px 40px;
+    border-radius: 20px;
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    color: #fff;
+}
+
+/* Search Bar */
+.search {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.search input {
+    padding: 10px 15px;
+    width: 70%;
+    border: none;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+    font-size: 16px;
+}
+
+.search button {
+    padding: 10px;
+    border: none;
+    background-color: #fff;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.search button:hover {
+    background-color: #e0e0e0;
+}
+
+.search img {
+    width: 20px;
+    height: 20px;
+}
+
+/* Weather Section */
+.weather-icon {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+.temp {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.city {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Details */
+.details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.col {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 10px;
+    border-radius: 15px;
+    width: 48%;
+}
+
+.col img {
+    width: 35px;
+    height: 35px;
+}
+
+.col p:first-child {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.col p:last-child {
+    font-size: 14px;
+    text-transform: capitalize;
+}
+
+/* Responsive */
+@media screen and (max-width: 400px) {
+    .container {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .search input {
+        width: 65%;
+    }
+
+    .col {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
